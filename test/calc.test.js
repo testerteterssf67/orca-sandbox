@@ -7,3 +7,4 @@ test('subtract', () => assert.equal(subtract(5, 3), 2));
 test('divide', () => assert.equal(divide(6, 3), 2));
 test('multiply', () => assert.equal(multiply(4, 3), 12));
 test('power', () => assert.equal(power(2, 10), 1024));
+test('power of zero', () => assert.equal(power(5, 0), 1));
