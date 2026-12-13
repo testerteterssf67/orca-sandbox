@@ -19,3 +19,7 @@ import { add } from "./src/calc.js";
 add(1, 2); // 3
 subtract(5, 3); // 2
 ```
+
+## Contributing
+
+Open a PR; CI must pass. Keep it small.
